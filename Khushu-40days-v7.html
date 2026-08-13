@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09070b">
+<title>40 Days of Us — Priyank & Khushu</title>
+<style>
+:root{--bg:#09070b;--bg2:#160b12;--pink:#ff719f;--rose:#ffb2c9;--gold:#f5d38c;--cream:#fff8fb;--muted:#c8b9c2;--glass:rgba(255,255,255,.075)}
+*{box-sizing:border-box}html,body{margin:0;background:#050407;color:var(--cream);font-family:Georgia,serif}body{min-height:100vh;overflow-x:hidden}.app{min-height:100vh;max-width:540px;margin:auto;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 10%,#351224 0,transparent 32%),radial-gradient(circle at 90% 85%,#2b1b11 0,transparent 30%),linear-gradient(150deg,var(--bg),var(--bg2),var(--bg))}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.5;animation:tw 3s infinite}.screen{min-height:100svh;padding:28px 22px 34px;position:relative;z-index:2;display:none;flex-direction:column;animation:in .7s ease both}.screen.active{display:flex}.center{justify-content:center;align-items:center;text-align:center}@keyframes in{from{opacity:0;transform:translateY(20px) scale(.985);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}@keyframes tw{50%{opacity:1;transform:scale(1.8)}}@keyframes pulse{50%{transform:scale(1.12);filter:drop-shadow(0 0 20px #ff719f)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes pop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+.glow{position:absolute;border-radius:50%;filter:blur(65px);opacity:.2;width:260px;height:260px;background:#ff4f8b;pointer-events:none}.g1{top:-130px;left:-100px}.g2{bottom:-130px;right:-120px;background:#e4b65f}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}h1{font-size:48px;line-height:.94;font-weight:500;margin:16px 0}h2{font-size:32px;line-height:1.05;font-weight:500;margin:10px 0 15px}p{font:15px/1.7 Arial,sans-serif;color:var(--muted);margin:8px 0}.gold{color:var(--gold)}.pink{color:var(--rose)}.heart{font-size:68px;animation:pulse 1.5s infinite}.btn{border:1px solid rgba(245,211,140,.55);background:linear-gradient(135deg,rgba(255,113,159,.2),rgba(245,211,140,.08));color:#fff;border-radius:999px;padding:14px 22px;font:600 13px Arial,sans-serif;letter-spacing:.7px;cursor:pointer;transition:.25s;box-shadow:0 15px 45px #0006}.btn:active{transform:scale(.97)}.hint{margin-top:25px;color:#9f8e98;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.back{border:0;background:none;color:#a999a3;padding:0 0 18px;text-align:left;font:12px Arial,sans-serif;cursor:pointer}.card{background:var(--glass);border:1px solid #ffffff17;border-radius:24px;padding:21px;margin:10px 0;backdrop-filter:blur(16px);box-shadow:0 20px 60px #0005}.quote{font-size:22px;line-height:1.42;color:#fff}.reveal{opacity:0;animation:reveal .7s ease forwards}@keyframes reveal{to{opacity:1;transform:none}}.d1{animation-delay:.2s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}.d4{animation-delay:.95s}.hidden{display:none!important}.counter{margin-top:auto;text-align:center;color:#887780;font:10px Arial,sans-serif;letter-spacing:2px}.progress{position:absolute;top:11px;left:22px;right:22px;height:2px;background:#fff1;border-radius:9px}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--gold));width:0;transition:.5s}
+.chat{display:flex;flex-direction:column;gap:9px;margin:15px 0}.bubble{max-width:82%;padding:12px 15px;border-radius:18px;background:#ffffff0d;border:1px solid #fff1;opacity:0;animation:reveal .6s forwards}.bubble.me{align-self:flex-end;background:#7b2948}.bubble.her{align-self:flex-start}.date{text-align:center;color:#9f8c96;font:10px Arial,sans-serif;letter-spacing:2px;margin:8px}.gift{width:150px;height:150px;margin:20px auto;position:relative;cursor:pointer;animation:float 2.5s infinite}.gift .box{position:absolute;left:18px;right:18px;bottom:10px;height:85px;background:linear-gradient(145deg,#8e2850,#52132e);border-radius:10px;box-shadow:0 20px 45px #0008}.gift .lid{position:absolute;left:10px;right:10px;bottom:86px;height:25px;background:linear-gradient(145deg,#a83a61,#661536);border-radius:8px}.gift .ribbon{position:absolute;left:64px;bottom:10px;width:22px;height:101px;background:#f2cf82}.gift .bow{position:absolute;left:40px;bottom:101px;font-size:38px;color:#f2cf82}.gift.open{animation:pop .6s forwards}.gift.open .box{transform:translateY(20px);opacity:.5}.gift.open .lid{transform:rotate(-18deg) translate(-15px,-20px)}.gift.open .bow{transform:translateY(-35px) scale(1.2);opacity:0}.giftmsg{text-align:center;min-height:55px;font-size:18px;color:#fff}.count{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.envelope{margin:25px auto;width:250px;height:160px;position:relative;cursor:pointer;perspective:900px}.envbody{position:absolute;inset:0;border-radius:12px;background:linear-gradient(145deg,#e4b982,#9b5d54);box-shadow:0 20px 60px #0007}.flap{position:absolute;left:0;right:0;top:0;border-left:125px solid transparent;border-right:125px solid transparent;border-top:85px solid #c5826d;transform-origin:top;transition:.8s;z-index:4}.paper{position:absolute;left:14px;right:14px;bottom:12px;height:125px;background:#fff7e9;color:#3b2630;padding:15px;z-index:2;transition:.9s;font-size:12px;line-height:1.5;overflow:hidden}.envelope.open .flap{transform:rotateX(175deg)}.envelope.open .paper{transform:translateY(-75px);height:220px}.letter{display:none;text-align:left}.envelope.open+.letter{display:block;animation:reveal .7s}.distance{margin:35px 0;text-align:center}.hearts{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;height:75px;overflow:visible}.hearts .person{transition:transform .9s cubic-bezier(.2,.8,.2,1)}.person{font-size:40px;animation:pulse 2s infinite}.line{height:2px;flex:1;background:linear-gradient(90deg,var(--pink),var(--gold),var(--pink));position:relative}.km{font:700 18px Arial,sans-serif;color:var(--gold);margin:14px}.home{width:260px;height:210px;margin:25px auto;position:relative}.house{position:absolute;left:35px;right:35px;bottom:5px;height:125px;border:2px solid #e9c57e;border-radius:10px;background:linear-gradient(#351526,#170b12)}.roof{position:absolute;left:20px;right:20px;top:10px;height:95px;border-left:3px solid #e9c57e;border-top:3px solid #e9c57e;transform:rotate(45deg) skew(-10deg);border-radius:7px}.door{position:absolute;bottom:0;left:110px;width:42px;height:70px;background:#8d4560;border:1px solid #e9c57e;border-radius:7px 7px 0 0}.win{position:absolute;width:35px;height:35px;border:1px solid #e9c57e;background:#1d2940;top:45px}.w1{left:50px}.w2{right:50px}.room{display:grid;grid-template-columns:1fr 1fr;gap:10px}.room button{min-height:90px;background:#ffffff09;border:1px solid #fff1;border-radius:18px;color:#fff;font-size:14px;cursor:pointer}.room small{display:block;color:#9f8d96;margin-top:6px}.final h1{font-size:52px}.fade{animation:fade 2s ease both}@keyframes fade{0%,25%{opacity:0}45%,80%{opacity:1}100%{opacity:1}}
+.egg{position:absolute;width:8px;height:8px;background:#f5d38c;border-radius:50%;opacity:.12;cursor:pointer}.e1{top:24%;right:9%}.e2{top:72%;left:8%}.hidden{display:none!important}.secret{display:none;color:var(--gold);font-size:13px;margin-top:15px}.show{display:block!important;animation:pop .5s}
+
+.real-letter{display:none;position:relative;margin:24px 0 20px;perspective:1000px}.real-letter.showLetter{display:block;animation:letterIn 1s cubic-bezier(.2,.8,.2,1) both}@keyframes letterIn{from{opacity:0;transform:translateY(45px) rotateX(8deg) scale(.96)}to{opacity:1;transform:none}}.paper-page{position:relative;background:linear-gradient(105deg,#fffaf0,#f7eddc 50%,#fffaf0);color:#39252b;border-radius:3px;padding:31px 25px 27px;box-shadow:0 25px 70px #000b,0 3px 0 #c9a978;overflow:hidden}.paper-page:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 28px,#9b6d5720 29px);pointer-events:none}.paper-page:after{content:"";position:absolute;top:0;left:0;width:100%;height:7px;background:linear-gradient(90deg,#9b3d55,#e3b96d,#9b3d55)}.paper-top{font:10px Arial,sans-serif;letter-spacing:2px;color:#9a6f65;text-align:right;margin-bottom:22px}.paper-title{font-size:30px;font-style:italic;color:#6b293d;margin-bottom:15px}.paper-body{position:relative;z-index:1;font:15px/1.85 Georgia,serif}.paper-body p{font:inherit;color:#50373d;margin:0 0 15px}.paper-body b{color:#6d2840}.signature{font-size:18px!important;text-align:right;margin-top:25px!important}.paper-footer{position:relative;z-index:1;margin-top:22px;padding-top:12px;border-top:1px solid #9b6d5745;text-align:center;font:9px Arial,sans-serif;letter-spacing:2px;color:#9a6f65}.envelope.opened{animation:envOut .8s forwards}@keyframes envOut{to{opacity:0;transform:translateY(-25px) scale(.94);pointer-events:none}}
+/* ---------- Future chapter: cinematic interactions ---------- */
+.future-intro{opacity:0;animation:futureRise .9s .15s forwards}.future-sub{opacity:0;animation:futureRise .9s .4s forwards}
+@keyframes futureRise{from{opacity:0;transform:translateY(22px);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+.home{filter:drop-shadow(0 20px 35px #0008);animation:homeFloat 4s ease-in-out infinite}
+@keyframes homeFloat{50%{transform:translateY(-7px)}}
+.home .house{animation:houseGlow 2.8s ease-in-out infinite}
+@keyframes houseGlow{50%{box-shadow:0 0 35px #f5d38c18}}
+.home .win{animation:windowGlow 2s ease-in-out infinite alternate}
+.home .w2{animation-delay:.8s}
+@keyframes windowGlow{from{box-shadow:0 0 2px #f5d38c00}to{box-shadow:0 0 18px #f5d38c55}}
+.room button{position:relative;overflow:hidden;transition:transform .25s,background .3s,border-color .3s}
+.room button:before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle,#f5d38c33 0 7%,transparent 8% 100%);transform:scale(0);transition:transform .5s}
+.room button:active{transform:scale(.96)}
+.room button.active-room{border-color:#f5d38c99;background:#f5d38c10;transform:translateY(-3px)}
+.room button.active-room:before{transform:scale(1)}
+.roomcard-anim{animation:roomReveal .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes roomReveal{from{opacity:0;transform:translateY(18px) scale(.97);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.future-heart{font-size:28px;display:inline-block;animation:miniHeart 1.5s ease-in-out infinite}
+@keyframes miniHeart{50%{transform:scale(1.18);filter:drop-shadow(0 0 10px #ff719f)}}
+.future-dream{position:relative;overflow:hidden}
+.future-dream:after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(90deg,transparent,#fff4,transparent);transform:skewX(-18deg);animation:sheen 4s 1.2s infinite}
+@keyframes sheen{0%,60%{left:-80%}100%{left:140%}}
+/* ---------- Final chapter: cinematic ending ---------- */
+.final{overflow:hidden}
+.final .final-heart{font-size:82px;opacity:0;animation:finalHeart 1.4s .6s cubic-bezier(.2,.8,.2,1) forwards, pulse 2.2s 2s infinite}
+@keyframes finalHeart{from{opacity:0;transform:scale(.2);filter:blur(10px)}70%{opacity:1;transform:scale(1.12)}to{opacity:1;transform:scale(1)}}
+.final-line{opacity:0;transform:translateY(15px);animation:finalLine 1s forwards}
+.final-line:nth-child(1){animation-delay:1.4s}.final-line:nth-child(2){animation-delay:2.2s}.final-line:nth-child(3){animation-delay:3s}
+@keyframes finalLine{to{opacity:1;transform:none}}
+.final-name{opacity:0;animation:nameReveal 1.3s 4s forwards}
+@keyframes nameReveal{from{opacity:0;letter-spacing:10px;filter:blur(8px)}to{opacity:1;letter-spacing:1px;filter:none}}
+.final-card{opacity:0;animation:finalCard 1s 4.8s forwards}
+@keyframes finalCard{from{opacity:0;transform:translateY(25px) scale(.96)}to{opacity:1;transform:none}}
+.final-orbit{position:absolute;width:240px;height:240px;border:1px solid #f5d38c18;border-radius:50%;animation:orbitSpin 18s linear infinite;pointer-events:none}
+.final-orbit:before,.final-orbit:after{content:"❤️";position:absolute;font-size:13px}.final-orbit:before{top:-7px;left:50%}.final-orbit:after{bottom:15px;right:-7px}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+.final-spark{position:absolute;width:3px;height:3px;background:#f5d38c;border-radius:50%;animation:finalSpark 3s infinite}
+@keyframes finalSpark{0%,100%{opacity:.1;transform:scale(.5)}50%{opacity:1;transform:scale(1.7)}}
+
+/* Extra cinematic motion for the early chapters */
+.intro-orb{width:170px;height:170px;border-radius:50%;position:relative;margin:4px auto 8px;display:grid;place-items:center;animation:orbFloat 4s ease-in-out infinite}
+.intro-orb:before,.intro-orb:after{content:"";position:absolute;border-radius:50%;inset:0;border:1px solid #f5d38c33;animation:orbRing 4s linear infinite}
+.intro-orb:after{inset:14px;border-color:#ff719f28;animation-duration:3s;animation-direction:reverse}
+@keyframes orbFloat{50%{transform:translateY(-8px) scale(1.03)}}@keyframes orbRing{to{transform:rotate(360deg)}}
+.intro-heart{font-size:62px;z-index:1;animation:pulse 1.7s infinite}
+.intro-line{opacity:0;animation:introText .8s forwards}
+@keyframes introText{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.begin-btn{animation:buttonBreath 2.5s 1.6s ease-in-out infinite}
+@keyframes buttonBreath{50%{box-shadow:0 0 28px #ff719f2b,0 15px 45px #0006}}
+.chapter-title{opacity:0;animation:chapterTitle .9s .15s forwards}
+@keyframes chapterTitle{from{opacity:0;transform:translateX(-18px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.chapter-card{opacity:0;animation:chapterCard .8s .25s forwards}
+.chapter-card:nth-of-type(2){animation-delay:.55s}.chapter-card:nth-of-type(3){animation-delay:.85s}
+@keyframes chapterCard{from{opacity:0;transform:translateY(24px) scale(.98);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.gift-intro{opacity:0;animation:introText .8s .35s forwards}
+.gift-glow{position:absolute;inset:25% 8% auto;height:160px;background:#ff719f12;filter:blur(40px);pointer-events:none}
+.gift-msg-animate{animation:giftMsg .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes giftMsg{from{opacity:0;transform:translateY(10px) scale(.97);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+#vtext.v-change{animation:vChange .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes vChange{from{opacity:0;transform:scale(.96) translateY(8px);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+.tap-pulse{animation:tapPulse .8s ease}
+@keyframes tapPulse{50%{transform:scale(1.025);box-shadow:0 0 25px #f5d38c25}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+<div id="stars"></div><div class="glow g1"></div><div class="glow g2"></div>
+<div class="egg e1" onclick="secret(1)"></div><div class="egg e2" onclick="secret(2)"></div>
+
+<section class="screen active center" id="s0">
+<div class="intro-orb"><div class="intro-heart">❤️</div></div>
+<div class="eyebrow intro-line">made only for you</div>
+<h1 class="intro-line">40 Days<br><span class="gold">of Us</span></h1>
+<p class="intro-line">Khushu, I made this little world for you...</p>
+<p class="intro-line">because I wanted you to feel, even for a few minutes,<br>how much you mean to me. 🫂</p>
+<button class="btn begin-btn" onclick="go(1)">OPEN OUR LITTLE WORLD ✦</button>
+<div class="hint">tap to begin</div>
+</section>
+
+<section class="screen" id="s1">
+<div class="progress"><span></span></div><button class="back" onclick="go(0)">← back</button>
+<div class="eyebrow chapter-title">chapter 01</div>
+<h2 class="chapter-title">The random beginning</h2>
+<p class="chapter-card">Just another Instagram group chat... just another conversation... except <span class="pink">you were there.</span></p>
+<div class="chat chapter-card">
+<div class="date">BEFORE WE KNEW ❤️</div>
+<div class="bubble her">Just a random group chat...</div>
+<div class="bubble me" style="animation-delay:.35s">...and somehow I found you.</div>
+<div class="bubble her" style="animation-delay:.7s">Then we started talking.</div>
+<div class="bubble me" style="animation-delay:1.05s">And I didn't know you would become this important.</div>
+</div>
+<div class="card chapter-card"><div class="date">06 / 07 ❤️</div><div class="quote">The day we chose each other.</div><p>Maybe that was the moment a random conversation became the beginning of my favourite story.</p></div>
+<button class="btn begin-btn" onclick="go(2)">Continue our story →</button>
+<div class="counter">01 / 09</div>
+</section>
+
+<section class="screen center" id="s2">
+<div class="progress"><span></span></div><button class="back" style="align-self:flex-start" onclick="go(1)">← back</button>
+<div class="eyebrow chapter-title">chapter 02</div>
+<h2 class="chapter-title">21 little things</h2>
+<p class="gift-intro">I have 21 little things to tell you.<br>One tap. One little piece of my heart.</p>
+<div class="gift-glow"></div>
+<div class="count" id="gc">1 / 21</div>
+<div class="gift" id="gift" onclick="unwrap()"><div class="box"></div><div class="lid"></div><div class="ribbon"></div><div class="bow">🎀</div></div>
+<div class="giftmsg" id="giftmsg">Tap the gift 🎁</div>
+<button class="btn hidden" id="giftNext" onclick="go(3)">There's more →</button>
+<div class="counter">02 / 09</div>
+</section>
+
+<section class="screen" id="s3"><div class="progress"><span></span></div><button class="back" onclick="go(2)">← back</button>
+<div class="eyebrow">chapter 03</div><h2>The part I want you to understand</h2>
+<div class="card"><div class="quote" id="vtext">Sometimes I overthink.</div></div>
+<button class="btn" id="vbtn" onclick="vulnerable();this.classList.remove('tap-pulse');void this.offsetWidth;this.classList.add('tap-pulse')">Tap to understand me</button>
+<div class="secret" id="vsecret">I am learning to make my fear quieter than my love, and to love you with more trust, patience and calmness. ❤️</div>
+<button class="btn hidden" id="vNext" onclick="go(4)">I want to tell you one more thing →</button>
+<div class="counter">03 / 09</div></section>
+
+<section class="screen" id="s4"><div class="progress"><span></span></div><button class="back" onclick="go(3)">← back</button>
+<div class="eyebrow">chapter 04</div><h2>We were never perfect.</h2>
+<div class="card"><div class="quote">We fought.</div><p>We got hurt. Sometimes words came out wrong. Sometimes things felt heavy.</p></div>
+<div class="card"><div class="quote">But we stayed.</div><p>We talked. We apologized. We tried again. And somehow, we kept choosing us.</p></div>
+<div class="card"><div class="quote">That's our story.</div><p>Not perfect. Just real, imperfect, messy and beautiful.</p></div>
+<button class="btn" onclick="go(5)">Tell me why you love me →</button><div class="counter">04 / 09</div></section>
+
+<section class="screen center" id="s5"><div class="progress"><span></span></div><button class="back" style="align-self:flex-start" onclick="go(4)">← back</button>
+<div class="eyebrow">chapter 05</div><h2>Why I love you</h2><p>Tap the heart. One reason at a time.</p>
+<div class="heart" id="whyheart" onclick="why()">❤️</div><div class="giftmsg" id="whymsg">Your smile.</div>
+<button class="btn hidden" id="whyNext" onclick="go(6)">One more thing →</button><div class="counter">05 / 09</div></section>
+
+<section class="screen" id="s6"><div class="progress"><span></span></div><button class="back" onclick="go(5)">← back</button>
+<div class="eyebrow">chapter 06</div><h2>1800 km</h2><p>Far on the map. Close in every way that matters.</p>
+<div class="distance"><div class="hearts"><div class="person">❤️</div><div class="line"></div><div class="person">❤️</div></div><div class="km" id="km">1800 KM</div></div>
+<div class="card"><div class="quote" id="distmsg">Come a little closer...</div></div>
+<button class="btn" onclick="closer()">Bring us closer ❤️</button>
+<button class="btn hidden" id="distNext" onclick="go(7)">Now imagine our future →</button><div class="counter">06 / 09</div></section>
+
+<section class="screen" id="s7">
+<div class="progress"><span></span></div><button class="back" onclick="go(6)">← back</button>
+<div class="eyebrow future-intro">chapter 07</div>
+<h2 class="future-intro">The future I secretly imagine</h2>
+<p class="future-sub">I don't know exactly what the future will look like, but every little picture in my head somehow has you in it.</p>
+
+<div class="home">
+  <div class="roof"></div>
+  <div class="house"><div class="win w1"></div><div class="win w2"></div><div class="door"></div></div>
+</div>
+
+<div class="card future-dream">
+  <div class="quote"><span class="future-heart">❤️</span> Explore our little future</div>
+  <p>Tap one of the little rooms below and let me show you what I imagine with you...</p>
+</div>
+
+<div class="room">
+<button onclick="room(this,'Living room','Lazy evenings, random talks, laughing at absolutely nothing, and sometimes just sitting together without needing to say anything.')">🏡<small>Living room</small></button>
+<button onclick="room(this,'Kitchen','Probably arguments about who cooks... followed by us laughing and eating together anyway.')">🍳<small>Kitchen</small></button>
+<button onclick="room(this,'Balcony','Late-night talks, looking at the sky, and telling each other things we never want to forget.')">🌙<small>Balcony</small></button>
+<button onclick="room(this,'Our door','The door I imagine opening after a long day, knowing that you are on the other side.')">🚪<small>Our door</small></button>
+</div>
+
+<div class="card hidden" id="roomcard">
+  <div class="gold" id="roomtitle"></div>
+  <p id="roomtext"></p>
+</div>
+
+<div class="card future-dream">
+  <div class="quote">Then comes the part I dream about most... 💍</div>
+  <p>Our marriage, our home, our ordinary little life together, and all those small moments that would mean more to me than anything grand.</p>
+</div>
+
+<div class="card future-dream">
+  <div class="quote"><span class="gold">Two little dreams</span></div>
+  <p>Maybe one day there will be two little names we say with the biggest smiles...</p>
+  <p style="font-size:19px;color:#fff;text-align:center"><b>Khushali</b> ❤️ &nbsp;&nbsp; <b>Priyanshu</b> ❤️</p>
+  <p style="text-align:center">Maybe it's only a dream today, but it's one of my favourite dreams.</p>
+</div>
+
+<div class="card">
+  <div class="quote">And if you ask me what I really want...</div>
+  <p>Not a perfect life. Not a perfect relationship.</p>
+  <p><b class="pink">Just a real life with you in it.</b></p>
+</div>
+
+<button class="btn" id="futureNext" onclick="go(8)">Read what I never want to leave unsaid →</button>
+<div class="counter">07 / 09</div>
+</section>
+
+<section class="screen" id="s8"><div class="progress"><span></span></div><button class="back" onclick="go(7)">← back</button>
+<div class="eyebrow">chapter 08</div><h2>One letter</h2><p>There is something I want you to read.</p>
+<div class="envelope" id="env" onclick="openLetter()">
+  <div class="envbody"></div><div class="flap"></div>
+  <div class="paper">For Khushu ❤️<br><br>Tap to open...</div>
+</div>
+
+<div class="real-letter" id="realLetter">
+  <div class="paper-shadow"></div>
+  <div class="paper-page">
+    <div class="paper-top">06 • 07 • 2026</div>
+    <div class="paper-title">Meri Khushu,</div>
+    <div class="paper-body">
+      <p>pata nahi main apne dil ki saari baatein kabhi words mein theek se keh paunga ya nahi, par aaj bas dil ki baat likh raha hoon,</p>
+
+      <p>kabhi kabhi sochta hoon, hum ek random Instagram group chat mein mile the, aur mujhe bilkul nahi pata tha ki wahi ek chhoti si mulaqat meri zindagi ki itni khoobsurat kahani ban jayegi, 06/07 ko jab humne ek dusre ko choose kiya, tab shayad mujhe andaza bhi nahi tha ki tum mere liye itni important ho jaogi,</p>
+
+      <p>hamare beech bahut kuch hua hai, hasi bhi, pyaar bhi, chhoti chhoti nok-jhok bhi, ladai bhi, gusse ke moments bhi, aur kabhi kabhi aise pal bhi jab hum dono bahut hurt hue, lekin har baar ek cheez mujhe sabse zyada yaad rahi, <b>humne ek dusre ko chhodne ke bajay ek dusre ko samajhne ki koshish ki,</b></p>
+
+      <p>main maanta hoon ki main perfect nahi hoon, main bahut overthink karta hoon, kabhi kabhi bahut sawaal kar leta hoon, kabhi possessive ho jata hoon, aur kabhi meri feelings mujhse aisi baat kehwa deti hain jiska baad mein mujhe khud pachtawa hota hai, par Khushu, meri kisi bhi kami ke peeche tumhe hurt karna kabhi mera intention nahi raha,</p>
+
+      <p>kabhi kabhi mujhe bas tumhe khone ka darr lagta hai, kyunki tum mere liye sirf meri girlfriend nahi ho, tum meri favourite person ho, meri khushi ka ek bahut bada hissa ho, aur meri woh person ho jiske saath main apni chhoti se chhoti baat bhi share karna chahta hoon,</p>
+
+      <p>aur tumne jab mujhe meri kamiyon ke saath accept kiya, jab tumne kaha ki mujhe tumhare liye perfect banne ki zarurat nahi hai, tab pata nahi tumhe kitna normal laga hoga, par mere liye tumhare woh words bahut special the, tumne mujhe feel karaya ki mujhe tumhara pyaar paane ke liye koi aur banne ki zarurat nahi,</p>
+
+      <p>main phir bhi har roz thoda better banna chahta hoon, tumhare liye perfect banne ke liye nahi, balki tumhare saath ek better insaan aur better partner banne ke liye, main apne gusse ko samajhna chahta hoon, apni overthinking ko control karna chahta hoon, aur tumhe zyada trust, zyada patience aur zyada sukoon dena chahta hoon,</p>
+
+      <p>hum 1800 km door hain, par sach kahun toh tum mere dil ke sabse paas ho, abhi ye distance bahut bada lagta hai, par mujhe yakeen hai ek din ye sirf ek number reh jayega, aur us din main tumhe screen ke through miss nahi karunga, bas tumhare paas baithkar tumhe dekhunga,</p>
+
+      <p>main tumhare saath shaadi ke sapne dekhta hoon, ek chhota sa apna ghar, tumhare saath normal si zindagi, bina kisi special reason ke saath mein chai, random walks, silly fights, phir mana lena, ek dusre ki care karna, aur bahut saari hasi, aur haan, kabhi kabhi main un do chhote sapno ke naam bhi soch leta hoon, <b>Khushali</b> aur <b>Priyanshu</b>,</p>
+
+      <p>mujhe nahi pata future exactly kaisa hoga, par itna zaroor pata hai, main us future mein tumhe apne paas imagine karta hoon,</p>
+
+      <p><b>Khushu, mujhe tumse sirf pyaar nahi hai, mujhe tumhari kadar hai, tumhari fikr hai, tumhari presence ki aadat hai, aur tumhare saath ek poori zindagi jeene ki khwahish hai,</b></p>
+
+      <p>bas aise hi mera haath pakadkar saath rehna, hum dono perfect nahi hain, par hum dono milkar apni imperfect si love story ko bahut khoobsurat bana sakte hain,</p>
+
+      <p class="signature">bahut saara pyaar,<br><b>tumhara Priyank ❤️</b></p>
+    </div>
+    <div class="paper-footer">40 DAYS OF US • TO BE CONTINUED</div>
+  </div>
+</div>
+
+<button class="btn hidden" id="letterNext" onclick="go(9)">One last thing →</button><div class="counter">08 / 09</div></section>
+
+<section class="screen center final" id="s9">
+<div class="final-orbit"></div>
+<div class="final-spark" style="top:17%;left:17%;animation-delay:.2s"></div>
+<div class="final-spark" style="top:29%;right:14%;animation-delay:1s"></div>
+<div class="final-spark" style="bottom:25%;left:12%;animation-delay:1.7s"></div>
+<div class="final-spark" style="bottom:15%;right:18%;animation-delay:.8s"></div>
+
+<div class="eyebrow final-line">for khushu</div>
+<div class="final-heart">❤️</div>
+
+<div class="final-line" style="animation-delay:1.6s">
+  <h1>40 days.</h1>
+</div>
+
+<p class="final-line" style="animation-delay:2.4s">
+  Countless conversations.<br>
+  Beautiful moments.<br>
+  Some difficult ones too.<br>
+  <span class="gold">1800 km.</span>
+</p>
+
+<div class="card final-card">
+  <div class="quote">And somehow...</div>
+  <p><b class="pink">my love for you keeps growing.</b></p>
+</div>
+
+<div class="final-line" style="animation-delay:3.4s">
+  <p>Thank you for choosing me.<br>Thank you for staying.<br>Thank you for being you.</p>
+</div>
+
+<h2 class="final-name"><span class="gold">Priyank ❤️ Khushu</span></h2>
+
+<div class="quote final-line" style="animation-delay:5s">
+  My world.<br>
+  My person.<br>
+  My home.<br>
+  My future.<br>
+  My forever.
+</div>
+
+<h2 class="final-line" style="animation-delay:6s">
+  40 days down.<br><span class="gold">Forever to go.</span>
+</h2>
+
+<p class="final-line" style="animation-delay:6.8s">Because this is only our beginning. ❤️</p>
+<div class="counter">09 / 09 • to be continued...</div>
+</section>
+
+</div>
+<script>
+const screens=[...document.querySelectorAll('.screen')];let cur=0;
+function go(n){cur=n;screens.forEach((x,i)=>x.classList.toggle('active',i===n));document.querySelectorAll('.progress span').forEach(x=>x.style.width=(n/9*100)+'%');scrollTo({top:0,behavior:'smooth'})}
+const msgs=["I still can't believe you chose me.","Your smile can completely change my mood.","You became important before I realized it.","I love talking to you, even when we say nothing important.","Your little anger is somehow cute to me.","I love how you care.","I love the way you make me feel wanted.","I love that I can be imperfect around you.","I love your cute side.","I love your heart.","I love knowing you are somewhere in this huge world.","You are my favourite person to annoy.","You are the person I want to tell things to.","You make ordinary days feel special.","I feel lucky when I realize you're mine.","I don't want a perfect relationship, I want ours.","I want to keep growing with you.","I want to keep choosing you.","I want to see your smile for years.","I want a future with you.","And after all these reasons... I still just want you."];
+let gi=0;function unwrap(){if(gi>=21)return;const g=document.getElementById('gift');g.classList.remove('open');void g.offsetWidth;g.classList.add('open');setTimeout(()=>g.classList.remove('open'),520);const msg=document.getElementById('giftmsg');msg.classList.remove('gift-msg-animate');void msg.offsetWidth;msg.textContent=msgs[gi];msg.classList.add('gift-msg-animate');gi++;document.getElementById('gc').textContent=(gi>=21?21:gi)+" / 21";if(gi>=21){document.getElementById('gift').classList.add('hidden');document.getElementById('giftNext').classList.remove('hidden');msg.textContent="21 things weren't enough. ❤️"}}
+const vs=["Sometimes I overthink.","Sometimes I get scared of losing you.","Sometimes my love becomes louder than my calmness.","Sometimes I react before I think.","But please know one thing...","It is never because I doubt your heart.","It is because you mean too much to me.","I am learning to love you with more trust and more patience.","I want to become better, not perfect."];let vi=1;function vulnerable(){const card=document.getElementById('vtext');card.classList.remove('v-change');void card.offsetWidth;card.classList.add('v-change');card.textContent=vs[Math.min(vi,vs.length-1)];vi++;if(vi>=vs.length){document.getElementById('vsecret').classList.add('show');document.getElementById('vbtn').classList.add('hidden');document.getElementById('vNext').classList.remove('hidden')}}
+const wh=["Your smile.","Your eyes.","Your cute anger.","Your nature.","Your care.","The way you accept me.","The way you stay.","The way you make ordinary moments special.","Your heart.","You. Just you."];let wi=0;function why(){document.getElementById('whymsg').textContent=wh[Math.min(++wi,wh.length-1)];if(wi>=wh.length-1){document.getElementById('whyheart').classList.add('hidden');document.getElementById('whyNext').classList.remove('hidden');document.getElementById('whymsg').textContent="And after all those reasons... I still just want you. ❤️"}}
+const kms=[1800,1500,1200,900,600,300,100,0];let ki=0;function closer(){ki++;const step=Math.min(ki,kms.length-1);document.getElementById('km').textContent=kms[step]+" KM";document.getElementById('distmsg').textContent=step>=7?"One day, this distance will just be a memory. ❤️":step>=6?"Almost there...":"Come a little closer...";const hearts=document.querySelectorAll('#s6 .person');const amount=step>=7?44:step*6;hearts[0].style.transform=`translateX(${amount}px) scale(${1+step*.025})`;hearts[1].style.transform=`translateX(-${amount}px) scale(${1+step*.025})`;document.querySelector('#s6 .line').style.transform=`scaleX(${Math.max(.08,1-step*.13)})`;document.querySelector('#s6 .line').style.opacity=Math.max(.25,1-step*.1);if(step>=7){document.querySelector("#s6 .distance").style.transform="scale(1.06)";document.getElementById('distNext').classList.remove('hidden');document.querySelector("#s6 .btn:not(#distNext)").classList.add('hidden')}}
+function room(btn,t,x){document.querySelectorAll('#s7 .room button').forEach(b=>b.classList.remove('active-room'));btn.classList.add('active-room');const c=document.getElementById('roomcard');c.classList.remove('roomcard-anim');void c.offsetWidth;c.classList.add('roomcard-anim');c.classList.remove('hidden');document.getElementById('roomtitle').textContent=t;document.getElementById('roomtext').textContent=x}
+function openLetter(){const env=document.getElementById('env');if(env.classList.contains('opened'))return;env.classList.add('opened');setTimeout(()=>{env.classList.add('hidden');document.getElementById('realLetter').classList.add('showLetter');document.getElementById('letterNext').classList.remove('hidden')},850)}
+function secret(n){alert(n===1?"You found a tiny hidden piece of my heart. ❤️":"Secret: I love you more than I know how to say. 🫂")}
+for(let i=0;i<45;i++){let s=document.createElement('span');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';document.getElementById('stars').appendChild(s)}
+</script>
+</body>
+</html>
